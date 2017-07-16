@@ -1,4 +1,4 @@
-## Foundation
+## Foundation - 7
 
 1. 机制
 2. 数据结构与算法
@@ -7,16 +7,16 @@
 
 ## Core
 
-1. 网络层（retrofit，okhttp，Volley）
-2. kv 缓存
-3. 数据库（DBExecutor，greendao，）
-4. 日志
-5. 代码模块化
-6. 组件化方案
-7. 图片异步加载（picasso，glide，Fresco）
-8. 核心动画（recyclerview-animators，SpringingLayout，BaseAnimation）
+1. 网络层（retrofit，okhttp，Volley）-spark
+2. kv 缓存-邵杨
+3. 数据库（DBExecutor，greendao，）-7
+4. 日志-spark
+5. 代码模块化-金哥
+6. 组件化方案-7
+7. 图片异步加载（picasso，glide，Fresco）-spark
+8. 核心动画（recyclerview-animators，SpringingLayout，BaseAnimation）-7
 
-## Component
+## Component - spark
 
 1. UI 组件
 1.1 轮播组件（UltimateRecyclerView，）
@@ -28,20 +28,20 @@
 1.7 快速滑动（CustomFastScrollView）
 
 2. 工具组件（AndroidUtils，AndroidCommon
-2.1 二维码识别、条形码识别 与生成（android-zxingLibrary，
+2.1 二维码识别、条形码识别 与生成（android-zxingLibrary，-spark
 2.2 录音等媒体处理（Vitamio_IJKPlay_MediaPlay，
-2.3 摇一摇（androidSensor，
-2.4 支付组件
+2.3 摇一摇（androidSensor，-spark
+2.4 支付组件-spark
 2.5 
 
 ## Hybrid
 
-1. 热修复
-2. 动态化
+1. 热修复-金哥
+2. 动态化-spark
 
 ## Plugin-x
 
-1. 插件式
+1. 插件式-7
 
 ## 其他专题
 
