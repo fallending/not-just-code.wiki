@@ -19,17 +19,17 @@
 ## Component - spark
 
 1. UI 组件
-1.1 轮播组件（UltimateRecyclerView，）
-1.2 拉动刷新（android-pulltorefresh，）
-1.3 拖动排序（DragSortListView）
-1.4 滑动扩展（SwipeListView）
-1.5 分区抬头（StickyListHeaders）
-1.6 联系索引（IndexableListView）
-1.7 快速滑动（CustomFastScrollView）
+  1.1 轮播组件（UltimateRecyclerView，）
+  1.2 拉动刷新（android-pulltorefresh，）
+  1.3 拖动排序（DragSortListView）
+  1.4 滑动扩展（SwipeListView）
+  1.5 分区抬头（StickyListHeaders）
+  1.6 联系索引（IndexableListView）
+  1.7 快速滑动（CustomFastScrollView）
 
 2. 工具组件（AndroidUtils，AndroidCommon
-2.1 二维码识别、条形码识别 与生成（android-zxingLibrary，-spark
-2.2 录音等媒体处理（Vitamio_IJKPlay_MediaPlay，
+  2.1 二维码识别、条形码识别 与生成（android-zxingLibrary，-spark
+  2.2 录音等媒体处理（Vitamio_IJKPlay_MediaPlay，
 2.3 摇一摇（androidSensor，-spark
 2.4 支付组件-spark
 2.5 
